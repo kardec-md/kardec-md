@@ -46,9 +46,9 @@ São Luís nos deu as respostas a seguir. Depois, muitos outros Espíritos as co
 
 *— Não. Esse fluido só dá vida à matéria.*
 
-**VII. Como o perispírito é feito desse fluido, parece que nele o fluido fica condensado, e isso o deixa, até certo ponto, parecido com a matéria comum. É isso?**
+**VII. Como o perispírito é feito desse fluido, parece que nele o fluido fica condensado, e isso o deixa parecido, em parte, com a matéria comum. É isso?**
 
-*— Até certo ponto, como você diz, porque ele não tem todas as propriedades da matéria. E o grau de condensação varia de um mundo para outro.*
+*— Sim, mas só em parte, porque ele não tem todas as propriedades da matéria. E o grau de condensação varia de um mundo para outro.*
 
 **VIII. Como um Espírito consegue mover um objeto sólido?**
 
@@ -68,13 +68,13 @@ Repare na primeira frase dessa resposta: *“Esta resposta ainda não vai levar 
 
 *— Os que produzem efeitos assim são sempre Espíritos inferiores, que ainda não se libertaram totalmente da influência da matéria.*
 
-**XII. Entendemos que os Espíritos superiores não se ocupem de coisas que estão muito abaixo deles. Mas, como são mais livres da matéria, eles teriam o poder de fazer isso, se quisessem?**
+**XII. Entendemos que os Espíritos superiores não se ocupam de coisas que estão muito abaixo deles. Mas, como são mais livres da matéria, eles teriam o poder de fazer isso, se quisessem?**
 
-*— Os Espíritos superiores têm a força moral, assim como os outros têm a força física. Quando precisam da força física, recorrem a quem a tem. Já não foi dito a vocês que eles usam os Espíritos inferiores como vocês usam carregadores?*
+*— Os Espíritos superiores têm a força moral, assim como os outros têm a força física. Quando precisam da força física, recorrem a quem a tem. Já não foi dito a vocês que eles recorrem aos Espíritos inferiores como vocês chamam alguém forte para carregar peso?*
 
 Já vimos que a densidade do perispírito varia de um mundo para outro. Parece que ela também varia, num mesmo mundo, de um Espírito para outro. Nos Espíritos moralmente adiantados, o perispírito é mais sutil e se aproxima do perispírito dos Espíritos elevados. Nos inferiores, ao contrário, ele fica mais perto da matéria. É por isso que os Espíritos ainda atrasados guardam por muito tempo as ilusões da vida na Terra. Eles pensam e agem como se ainda tivessem um corpo, sentem os mesmos desejos e quase o mesmo apego aos prazeres físicos.
 
-Por ser mais material, esse perispírito tem mais afinidade com a matéria, e isso deixa os Espíritos inferiores mais aptos para as manifestações físicas. O perispírito é para o Espírito o que o corpo é para nós. E, quanto mais denso ele é, menos elevado é o Espírito. Essa densidade funciona como a força muscular do Espírito: dá a ele mais poder sobre os fluidos que as manifestações exigem. Os Espíritos de natureza mais sutil têm menos desse poder. Por isso, quando um Espírito elevado quer produzir efeitos assim, faz como alguém de pouca força, que chama um carregador: recorre a um Espírito acostumado a esse tipo de serviço.
+Por ser mais material, esse perispírito tem mais afinidade com a matéria, e isso deixa os Espíritos inferiores mais aptos para as manifestações físicas. O perispírito é para o Espírito o que o corpo é para nós. E, quanto mais denso ele é, menos elevado é o Espírito. Essa densidade funciona como a força muscular do Espírito: dá a ele mais poder sobre os fluidos que as manifestações exigem. Os Espíritos de natureza mais sutil têm menos desse poder. Por isso, quando um Espírito elevado quer produzir efeitos assim, faz como uma pessoa sem força física, que chama alguém forte para carregar o peso: recorre a um Espírito acostumado a esse tipo de serviço.
 
 **XIII. Se entendemos bem o que você disse, o princípio da vida está no fluido universal. O Espírito tira desse fluido o corpo semimaterial que é o seu perispírito. E é também por meio desse fluido que ele age sobre a matéria sem vida. É isso?**
 
@@ -120,9 +120,9 @@ Sem dúvida, esses fenômenos têm o magnetismo como princípio, mas não do jei
 
 Com essas pessoas acontece o mesmo que com os sonâmbulos, que, num estado parecido com o sono, percebem coisas além dos sentidos. Os sonâmbulos também podem agir sozinhos ou com a ajuda de outros Espíritos (veja, no capítulo 14, o trecho sobre os médiuns sonâmbulos).
 
-**XXI. Para mover os objetos sólidos, o Espírito se coloca dentro da própria substância deles ou fica de fora?**
+**XXI. Para mover um objeto sólido, o Espírito age de dentro do objeto ou de fora dele?**
 
-*— As duas coisas acontecem. Já dissemos que a matéria não é obstáculo para os Espíritos: eles penetram em tudo. Uma parte do perispírito se funde, de certo modo, com o objeto em que entra.*
+*— As duas coisas acontecem. Já dissemos que a matéria não é obstáculo para os Espíritos: eles atravessam tudo. Quando age de dentro, o Espírito não se mistura inteiro com o objeto: só uma parte do seu perispírito se une a ele, por assim dizer.*
 
 **XXII. Como o Espírito faz para bater? Ele usa algum objeto material?**
 
@@ -142,11 +142,11 @@ Essas explicações mostram que os Espíritos podem produzir todos os efeitos qu
 
 **XXV. Entre os fenômenos apresentados como prova da ação de uma força invisível, alguns são claramente contrários a todas as leis da natureza que conhecemos. Nesses casos, não é razoável duvidar?**
 
-*— É que o ser humano está longe de conhecer todas as leis da natureza. Se conhecesse todas, seria um Espírito superior. Cada dia que passa desmente quem acha que sabe tudo e quer impor limites à natureza, e nem por isso essas pessoas ficam menos orgulhosas. Ao revelar sem parar novos mistérios, Deus alerta o ser humano: ele deve desconfiar do próprio saber, porque um dia até a ciência do mais sábio vai ser posta em xeque. Vocês não veem todo dia objetos que, ao se mover, vencem a força da gravidade? Uma pedra atirada para o alto não vence essa força por um momento? Vocês se acham tão sábios, mas essa vaidade tola é desmentida a todo instante. Saibam que vocês ainda são muito pequenos.*
+*— É que o ser humano está longe de conhecer todas as leis da natureza. Se conhecesse todas, seria um Espírito superior. Cada dia que passa desmente quem acha que sabe tudo e quer impor limites à natureza, e mesmo assim essas pessoas continuam orgulhosas. Ao revelar sem parar novos mistérios, Deus alerta o ser humano: ele deve desconfiar do próprio saber, porque um dia até a ciência do mais sábio vai ser posta em xeque. Vocês não veem todo dia objetos que, ao se mover, vencem a força da gravidade? Uma pedra atirada para o alto não vence essa força por um momento? Vocês se acham tão sábios, mas essa vaidade tola é desmentida a todo instante. Saibam que vocês ainda são muito pequenos.*
 
 ### 75
 
-Essas respostas são claras e diretas. O ponto principal que elas mostram é este: as manifestações acontecem, antes de tudo, por meio do fluido universal. Esse fluido é o elemento de que toda a natureza é feita e contém o princípio da vida. Quem dá impulso a ele é o Espírito, esteja encarnado ou errante, isto é, no intervalo entre uma encarnação e outra.
+Essas respostas são claras e diretas. O ponto principal que elas mostram é este: as manifestações acontecem, antes de tudo, por meio do fluido universal. Esse fluido é o elemento de que toda a natureza é feita e contém o princípio da vida. Quem dá impulso a ele é o Espírito, esteja encarnado ou errante (no intervalo entre uma encarnação e outra).
 
 Quando se condensa, esse fluido forma o perispírito, o envoltório semimaterial do Espírito. Se o Espírito está encarnado, o perispírito fica unido à matéria do corpo. Se está na erraticidade, o perispírito fica livre. Em quem está encarnado, essa ligação varia: o perispírito fica mais preso ao corpo em uns e menos em outros.
 

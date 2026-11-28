@@ -410,7 +410,7 @@ JESUS.
 
 JESUS.
 
-Sem dúvida, não há nada de mau nessas duas mensagens. Mas será que o Cristo alguma vez falou com essa linguagem pretensiosa, exagerada e pomposa? Compare com a mensagem assinada com o mesmo nome que já vimos neste capítulo (mensagem IX) e veja qual das duas parece autêntica.
+Sem dúvida, não há nada de mau nessas duas mensagens. Mas será que o Cristo alguma vez falou com essa linguagem pretensiosa, exagerada e pomposa? Compare com a mensagem assinada com o mesmo nome que já vimos neste capítulo (mensagem IX) e veja se alguma das duas parece autêntica.
 
 Todas essas mensagens vieram do mesmo grupo e têm um ar de família: o mesmo estilo, as mesmas construções de frase e as mesmas expressões repetidas muitas vezes, como “*vão, vão, filhos*”. Por isso, dá para concluir que um só Espírito deu todas elas, usando nomes diferentes. Esse grupo era sério e honesto, mas tendia a acreditar fácil demais. Lá ninguém fazia evocações nem perguntas: todos só esperavam o que os Espíritos quisessem dizer por conta própria. Como dá para ver, isso não garante em nada que o Espírito seja quem diz ser. Algumas perguntas insistentes e bem lógicas teriam bastado para pôr esse Espírito no seu lugar. Mas ele sabia que não tinha nada a temer: ninguém perguntava nada a ele, e todos aceitavam de olhos fechados tudo o que ele dizia (veja o item 269).
 

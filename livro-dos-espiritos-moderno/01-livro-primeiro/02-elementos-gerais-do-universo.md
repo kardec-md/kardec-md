@@ -52,13 +52,13 @@ Desse ponto de vista, pode-se dizer que a matéria é o agente, o intermediário
 
 *— São distintos um do outro; no entanto, a união entre espírito e matéria é necessária para que a matéria possa expressar inteligência.*
 
-**— Essa união também é necessária para a manifestação do espírito?**
+**— Essa união também é necessária para o espírito se manifestar? (Aqui, “espírito” quer dizer o princípio inteligente em geral, não os seres que chamamos de Espíritos.)**
 
 *— Para vocês, sim, porque não possuem um organismo capaz de perceber o espírito sem a matéria. Seus sentidos não foram feitos para isso.*
 
-### 26 — Pode-se conceber o espírito sem a matéria e a matéria sem o espírito?
+### 26 — Se, para nós, o espírito só aparece junto com a matéria, dá pelo menos para pensar em cada um deles como uma coisa à parte?
 
-*— Sem dúvida, isso é possível pelo pensamento.*
+*— Sem dúvida. Mesmo que vocês não vejam o espírito sem a matéria, a mente de vocês consegue separar os dois e imaginar cada um sozinho.*
 
 ### 27 — Existem, então, dois elementos gerais do universo: a matéria e o espírito?
 
@@ -90,11 +90,11 @@ A gravidade é uma propriedade relativa. Fora das esferas de atração dos mundo
 
 *— São modificações que as moléculas elementares sofrem em consequência de sua união e de determinadas circunstâncias.*
 
-### 32 — De acordo com isso, os sabores, odores, cores, sons e as qualidades venenosas ou benéficas dos corpos seriam apenas modificações de uma única substância primitiva?
+### 32 — Então o sabor, o cheiro, a cor e o som das coisas, e até o fato de uma coisa ser venenosa ou fazer bem à saúde, também vêm dessas modificações da mesma matéria primitiva?
 
-*— Sem dúvida. Elas existem apenas em função da disposição dos órgãos destinados a percebê-las.*
+*— Sem dúvida. E essas qualidades não estão na coisa em si: só existem na relação com os órgãos que as percebem, e dependem de como esses órgãos são feitos.*
 
-A prova disso está no fato de que nem todos percebem as qualidades dos corpos da mesma forma: o que agrada ao gosto de uma pessoa pode ser desagradável a outra; o que alguns veem como azul, outros veem como vermelho; o que é veneno para uns pode ser inofensivo ou benéfico para outros.
+A prova é que nem todo mundo percebe as coisas do mesmo jeito. A mesma comida agrada a uma pessoa e desagrada a outra. A mesma cor pode parecer azul para uns e vermelha para outros. A mesma substância pode ser veneno para uns e não fazer mal, ou até fazer bem, a outros. Se essas qualidades estivessem na própria coisa, todo mundo as perceberia igual.
 
 ### 33 — A mesma matéria elementar pode experimentar todas as modificações e adquirir todas as propriedades?
 

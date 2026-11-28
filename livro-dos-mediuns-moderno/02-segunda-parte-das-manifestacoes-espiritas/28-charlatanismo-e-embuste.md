@@ -32,7 +32,7 @@ Em resumo: a mediunidade foi dada para o bem. Os bons Espíritos se afastam de q
 
 ### 307
 
-Com os médiuns de efeitos físicos, que produzem fenômenos materiais como movimentos e ruídos, a situação é outra. Esses fenômenos costumam ser obra de Espíritos inferiores, com menos escrúpulos. Isso não quer dizer que esses Espíritos sejam necessariamente maus. Uma pessoa pode ser um simples carregador e, ao mesmo tempo, muito honesta. Assim, um médium desse tipo que quisesse explorar sua mediunidade talvez encontrasse muitos Espíritos dispostos a ajudá-lo sem muita resistência.
+Com os médiuns de efeitos físicos, que produzem fenômenos materiais como movimentos e ruídos, a situação é outra. Esses fenômenos costumam ser obra de Espíritos inferiores, com menos escrúpulos. Isso não quer dizer que esses Espíritos sejam necessariamente maus. Uma pessoa pode fazer um trabalho braçal simples e, ao mesmo tempo, ser muito honesta. Assim, um médium desse tipo que quisesse explorar sua mediunidade talvez encontrasse muitos Espíritos dispostos a ajudá-lo sem muita resistência.
 
 Mas aí aparece outro problema. Assim como o médium de comunicações inteligentes, o médium de efeitos físicos não recebeu a mediunidade para o próprio prazer. Ele a recebeu com a condição de usá-la bem. Se abusar, pode perdê-la, ou ela pode se voltar contra ele. Afinal, os Espíritos inferiores estão sob as ordens dos superiores.
 
