@@ -24,7 +24,7 @@ Temos de admitir, porém, que essas manifestações às vezes ficam fortes e ins
 
 ### 85
 
-Já dissemos que as manifestações físicas servem para chamar nossa atenção para alguma coisa e para nos convencer de que existe uma força superior ao ser humano. Também dissemos que os Espíritos elevados não cuidam pessoalmente desse tipo de manifestação. Para produzir esses fenômenos, eles usam Espíritos inferiores, e sempre com esse objetivo.
+Já dissemos que as manifestações físicas servem para chamar nossa atenção para alguma coisa e para nos convencer de que existe uma força superior ao ser humano. Também dissemos que os Espíritos elevados não cuidam pessoalmente desse tipo de manifestação. Para produzir esses fenômenos, eles usam Espíritos inferiores, e sempre com o mesmo objetivo: chamar nossa atenção e nos convencer.
 
 Quando esse objetivo é alcançado, a manifestação material para, porque deixa de ser necessária. Um ou dois exemplos vão deixar isso mais claro.
 
@@ -34,7 +34,7 @@ Há muitos anos, no começo dos meus estudos sobre o Espiritismo, ouvi pancadas 
 
 Nessa época, eu me encontrava com frequência com um excelente médium escrevente, que recebia por escrito as mensagens dos Espíritos. No dia seguinte, perguntei ao Espírito que se comunicava por ele de onde vinham aquelas pancadas.
 
-*— Era o seu Espírito familiar, que queria falar com você.*
+*— Era um Espírito familiar seu, que queria falar com você.*
 
 Perguntei o que ele queria de mim.
 
@@ -62,21 +62,17 @@ Manifestações desse tipo não são raras nem novas. Quase todo lugar tem algum
 
 A superstição fez o resto: as casas onde eles aconteciam passaram a ser vistas como assombradas pelo diabo. Daí nasceram tantas histórias de fantasmas, umas fantasiosas, outras de arrepiar. E os golpistas, é claro, não perderam a chance de explorar a ingenuidade das pessoas.
 
-Também é fácil imaginar o efeito que esses fatos podem ter sobre pessoas impressionáveis, criadas no meio de superstições, mesmo quando ninguém exagera nada.
-
-Não é possível impedir que esses fatos aconteçam. Por isso, o meio mais seguro de evitar os problemas que eles podem trazer é divulgar a verdade. As coisas mais simples ficam assustadoras quando não sabemos o que as causa. Ninguém mais vai ter medo dos Espíritos quando todo mundo os conhecer. E quando quem presencia essas manifestações deixar de achar que está lidando com uma legião de demônios.
+Não é possível impedir que esses fatos aconteçam. Por isso, o meio mais seguro de evitar os problemas que eles podem trazer é divulgar a verdade. Até as coisas mais simples ficam assustadoras quando não sabemos sua causa. Quando todo mundo conhecer os Espíritos, ninguém mais vai ter medo nem achar que está lidando com uma legião de demônios.
 
 Na Revista Espírita há muitos casos autênticos desse tipo. Entre eles, o do Espírito batedor de Bergzabern, que passou oito anos se manifestando com pancadas e barulhos (edições de maio, junho e julho de 1858), e o da rua des Noyers, em Paris (agosto de 1860).
 
 ### 89
 
-Muitas vezes esses fatos chegam a ser verdadeiras perseguições. Conhecemos seis irmãs que moravam juntas. Durante muitos anos, toda manhã elas encontravam suas roupas espalhadas, rasgadas e cortadas em pedaços. E isso mesmo trancando tudo à chave.
+Muitas vezes esses fatos chegam a ser verdadeiras perseguições. Conhecemos seis irmãs que moravam juntas. Durante muitos anos, toda manhã elas encontravam suas roupas espalhadas, rasgadas e cortadas em pedaços, mesmo guardando tudo trancado à chave.
 
 Muitas pessoas já passaram por isto: estavam deitadas, bem acordadas, quando as cortinas em volta da cama começaram a sacudir, as cobertas foram arrancadas com violência e os travesseiros se ergueram. Algumas chegaram a ser jogadas para fora da cama. Fatos assim são muito mais frequentes do que se imagina. Mas, na maioria das vezes, quem passa por eles não tem coragem de contar, com medo de virar piada.
 
 Sabemos de pessoas que, por causa desses fatos, foram tratadas como se tivessem alucinações. Receberam o tratamento dado aos doentes mentais, e foi esse tratamento que as deixou loucas de verdade. A Medicina não consegue entender essas coisas, porque só aceita causas materiais. Por isso comete erros, muitas vezes desastrosos.
-
-Reconhecemos, é claro, que alguns casos são obra de alguém querendo pregar uma peça, ou de pura maldade. Digamos, porém, que uma boa investigação prove que nenhuma pessoa está por trás deles. Nesse caso, será preciso admitir que são obra do diabo, como alguns vão dizer, ou dos Espíritos, como dizemos nós. Mas de que Espíritos?
 
 ### 90
 
@@ -92,13 +88,13 @@ Voltaremos a esse assunto com mais detalhes no capítulo 9, sobre os lugares ass
 
 ### 91
 
-Quem executa esses fenômenos são Espíritos inferiores. Mas, muitas vezes, quem está por trás deles são Espíritos mais elevados. O objetivo é mostrar que existem seres sem corpo e uma força superior ao ser humano. Esses fatos dão o que falar, e até o medo que causam chama a atenção. Com o tempo, vão acabar convencendo até os mais céticos. Os céticos acham mais simples atribuir tudo à imaginação. É uma explicação cômoda, que dispensa qualquer outra. Mas, quando objetos são sacudidos ou atirados na cabeça de alguém, fica difícil dizer que a pessoa só imaginou tudo.
+Quem produz esses fenômenos são Espíritos inferiores. Mas, muitas vezes, quem está por trás deles são Espíritos mais elevados. O objetivo é mostrar que existem seres sem corpo e uma força superior ao ser humano. Esses fatos dão o que falar, e até o medo que causam chama a atenção. Com o tempo, vão acabar convencendo até os mais céticos. Os céticos acham mais simples atribuir tudo à imaginação. É uma explicação cômoda, que dispensa qualquer outra. Mas, quando objetos são sacudidos ou atirados na cabeça de alguém, fica difícil dizer que a pessoa só imaginou tudo.
 
 Todo efeito tem uma causa. Suponha que uma observação fria e calma mostre duas coisas. Primeiro, que um fenômeno não depende da vontade de ninguém nem de nenhuma causa material. Segundo, que ele dá sinais claros de inteligência e de vontade própria. Esse é o traço mais marcante desses fenômenos. Nesse caso, é preciso admitir que ele vem de uma inteligência oculta. Que seres misteriosos são esses? Os estudos espíritas respondem a isso com toda a segurança, porque nos permitem conversar com eles.
 
 Esses estudos também nos ensinam a separar o que é real do que é falso ou exagerado nos fenômenos que não presenciamos. Quando acontece algo fora do comum, seja um ruído, um movimento ou até uma aparição, a primeira coisa a pensar é que a causa é natural, porque isso é o mais provável. Aí é preciso procurar essa causa com o máximo cuidado e só aceitar a ação dos Espíritos quando não restar nenhuma dúvida. É assim que se evita qualquer ilusão. Mas quem leva um tapa no rosto ou uma bengalada nas costas sem ninguém por perto, como já aconteceu, não tem como duvidar de que há ali um ser invisível.
 
-Cada um deve desconfiar não só das histórias que parecem, no mínimo, exageradas, mas também das próprias impressões. Não devemos atribuir uma causa oculta a tudo o que não entendemos. Muitas causas simples e naturais podem produzir efeitos que parecem estranhos à primeira vista. Seria pura superstição ver Espíritos por toda parte, derrubando móveis, quebrando louça e causando as mil e uma confusões do dia a dia de uma casa. O mais sensato é pôr a culpa na falta de jeito.
+Cada um deve desconfiar não só das histórias que parecem, no mínimo, exageradas, mas também das próprias impressões. Não devemos atribuir uma causa oculta a tudo o que não entendemos. Muitas causas simples e naturais podem produzir efeitos que parecem estranhos à primeira vista. Seria pura superstição ver Espíritos por toda parte, derrubando móveis, quebrando louça e causando as mil e uma confusões do dia a dia de uma casa, quando o mais provável é que tenha sido só um descuido dos moradores.
 
 ## Arremesso de objetos
 
@@ -134,17 +130,17 @@ Sobre isso, vamos citar apenas a conversa que tivemos com um Espírito a respeit
 
 **V. Esses Espíritos são sempre inferiores. Então, se uma pessoa tem facilidade para servir de instrumento para eles, isso é um mau sinal sobre ela? Não mostra que ela tem afinidade com Espíritos assim?**
 
-*— Não exatamente, porque essa facilidade depende da constituição física da pessoa. Mesmo assim, muitas vezes ela revela um apego às coisas materiais que seria melhor não ter. É que, quanto mais elevada moralmente é a pessoa, mais ela atrai os bons Espíritos, e eles sempre afastam os maus.*
+*— Não exatamente, porque essa facilidade depende da constituição física da pessoa. Mesmo assim, muitas vezes ela revela um apego às coisas materiais que seria melhor não ter. Isso porque, quanto mais elevada moralmente é a pessoa, mais bons Espíritos ela atrai, e são eles que afastam os maus.*
 
 **VI. Onde o Espírito vai buscar os objetos que atira?**
 
-*— Na maioria das vezes, ele pega os objetos que atira no próprio lugar dos fenômenos ou ali perto. Uma força que parte do Espírito os lança pelo ar, e eles caem no ponto que ele mesmo escolhe.*
+*— Na maioria das vezes ele pega os objetos que atira no próprio lugar dos fenômenos ou ali perto. Uma força que parte do Espírito os lança pelo ar, e eles caem no ponto que ele mesmo escolhe.*
 
 **VII. As manifestações espontâneas muitas vezes são permitidas, e até provocadas, para convencer as pessoas. Então nos parece que alguns céticos teriam de dar o braço a torcer se elas acontecessem com eles mesmos. Eles vivem reclamando que nunca viram fatos que provem alguma coisa. Os Espíritos não poderiam dar a eles uma prova concreta?**
 
-*— Os ateus e os materialistas não presenciam o tempo todo os efeitos do poder de Deus e do pensamento? E mesmo assim negam Deus e a alma. Os milagres de Jesus converteram todos os que viviam na época dele? Os fariseus diziam a ele: ‘Mestre, mostre-nos um milagre’. Quem hoje pede para vocês mostrarem alguma manifestação não está fazendo o mesmo? Se essas pessoas não se convencem diante das maravilhas da Criação, também não se convenceriam nem se os Espíritos aparecessem para elas da forma mais clara possível. O orgulho as deixa empacadas, como mulas.*
+*— Os ateus e os materialistas não presenciam o tempo todo os efeitos do poder de Deus e do pensamento? E mesmo assim negam Deus e a alma. Os milagres de Jesus converteram todos os que viviam na época dele? Os fariseus pediam a ele: ‘Mestre, mostre-nos um milagre’. Quem hoje pede para ver uma manifestação não está fazendo a mesma coisa? Se essas pessoas não se convencem diante das maravilhas da Criação, também não se convenceriam nem se os Espíritos aparecessem para elas da forma mais clara possível. O orgulho as deixa empacadas, como mulas.*
 
-*Se procurassem com sinceridade, teriam muitas chances de ver. Deus não vê motivo para fazer por elas mais do que faz por quem busca aprender de verdade, porque Ele só recompensa quem tem boa vontade. A descrença delas não vai impedir que a vontade de Deus se cumpra. Vocês estão vendo que ela não impediu a Doutrina de se espalhar. Então parem de se preocupar com a oposição que fazem a vocês. Essa oposição funciona como a sombra numa pintura: faz a Doutrina se destacar ainda mais. Que mérito essas pessoas teriam se fossem convencidas à força? Deus deixa com elas toda a responsabilidade por essa teimosia, e esse peso é maior do que vocês imaginam. Felizes os que creem sem ter visto, disse Jesus, porque esses não duvidam do poder de Deus.*
+*Se procurassem com sinceridade, teriam muitas chances de ver. Deus não vê motivo para fazer por elas mais do que faz por quem busca aprender de verdade, porque Ele só recompensa quem tem boa vontade. A descrença delas não vai impedir que a vontade de Deus se cumpra. Vocês estão vendo que ela não impediu a Doutrina de se espalhar. Então parem de se preocupar com a oposição que fazem a vocês. Essa oposição funciona como a sombra numa pintura: faz a Doutrina se destacar ainda mais. Que mérito essas pessoas teriam se fossem convencidas à força? Deus deixa com elas toda a responsabilidade por essa teimosia, e esse peso é maior do que vocês imaginam. Felizes os que não viram e creram, disse Jesus, porque esses não duvidam do poder de Deus.*
 
 **VIII. Você acha bom evocarmos esse Espírito para pedir algumas explicações a ele?**
 
@@ -156,7 +152,7 @@ Veja agora como foi a conversa com o Espírito perturbador da rua des Noyers.
 
 **I. Evocação.**
 
-*— Por que me chamou? Quer levar umas pedradas? Aí ia ter um belo salve-se quem puder, apesar dessa sua pose de valente.*
+*— Por que me chamou? Quer umas pedradas? Aposto que todo mundo ia sair correndo, mesmo com essa sua pose de valente.*
 
 **II. Mesmo que você atirasse pedras em nós aqui, isso não nos assustaria. Pelo contrário: pedimos de verdade que atire algumas, se puder.**
 
@@ -238,7 +234,7 @@ Mais adiante, vamos ver o quanto a prece e os bons conselhos podem ajudar os Esp
 
 ### 96
 
-O transporte acontece quando um Espírito traz, por conta própria, objetos que não estavam no lugar onde estão as pessoas. Quase sempre são flores; muitas vezes, frutas, doces, joias etc. Esse fenômeno só se diferencia do arremesso de objetos, que acabamos de ver, em três coisas: o Espírito que o produz tem boa intenção, os objetos quase sempre são bonitos e eles chegam de um jeito suave, até delicado.
+O transporte acontece quando um Espírito traz, por conta própria, objetos que não estavam no lugar onde estão as pessoas. Quase sempre são flores; muitas vezes, frutas, doces, joias etc. Esse fenômeno se diferencia do arremesso de objetos em três coisas: o Espírito que o produz tem boa intenção, os objetos quase sempre são bonitos e eles chegam de um jeito suave, até delicado.
 
 ### 97
 
@@ -250,11 +246,11 @@ A melhor garantia de todas é o caráter de quem obtém esses efeitos: uma hones
 
 ### 98
 
-A teoria dos transportes e das manifestações físicas em geral está muito bem resumida na mensagem a seguir. Ela vem de um Espírito cujas comunicações têm sempre uma profundidade e uma lógica indiscutíveis. O leitor vai encontrar muitas delas ao longo deste livro. Ele se apresenta como Erasto, discípulo de Paulo, e como protetor do médium que recebeu a mensagem. Nela, Erasto compara os transportes com os fenômenos de tangibilidade, aqueles em que a matéria é tocada e movida, como as pancadas, os movimentos de objetos e a suspensão no ar:
+A teoria dos transportes e das manifestações físicas em geral está muito bem resumida na mensagem a seguir. Ela vem de um Espírito cujas comunicações têm sempre uma profundidade e lógica indiscutíveis. O leitor vai encontrar muitas delas ao longo deste livro. Ele se apresenta como Erasto, discípulo de Paulo, e como protetor do médium que recebeu a mensagem. Nela, Erasto compara os transportes com os fenômenos de tangibilidade, aqueles em que a matéria é tocada e movida, como as pancadas, os movimentos de objetos e a suspensão no ar:
 
 *— Quem quer obter um fenômeno assim precisa contar com médiuns que vou chamar de sensitivos, isto é, que têm, no grau mais alto, as faculdades mediúnicas de expansão e de penetrabilidade. Isso porque o sistema nervoso deles se excita com facilidade e, por meio de certas vibrações, permite que lancem ao redor uma grande quantidade do próprio fluido animalizado.*
 
-*As pessoas impressionáveis podem facilmente se tornar excelentes médiuns para os efeitos físicos de tangibilidade e de transporte. São pessoas cujos nervos vibram com a menor sensação e que se deixam tocar por qualquer influência, moral ou física, de dentro ou de fora. O sistema nervoso delas quase não tem a camada isolante que envolve o da maioria dos encarnados, e é isso que as torna capazes de produzir esses fenômenos. Com uma pessoa assim, se nenhuma outra característica dela atrapalhar a mediunidade, é fácil obter os fenômenos de tangibilidade: pancadas nas paredes e nos móveis, movimentos inteligentes e até a suspensão no ar dos objetos mais pesados. E fica mais fácil ainda se, em vez de um médium, houver vários, todos bem-dotados.*
+*Os sensitivos são pessoas cujos nervos vibram com a menor sensação e que se deixam afetar por qualquer influência, moral ou física, de dentro ou de fora. Na maioria dos encarnados, o sistema nervoso é envolvido por uma espécie de camada isolante. Nos sensitivos, essa camada quase não existe, e é isso que faz deles excelentes médiuns para os efeitos físicos de tangibilidade e de transporte. Com um médium assim, se nenhuma outra característica dele atrapalhar a mediunidade, é fácil obter os fenômenos de tangibilidade: pancadas nas paredes e nos móveis, movimentos inteligentes e até a suspensão no ar dos objetos mais pesados. E fica mais fácil ainda se, em vez de um médium, houver vários, todos bem-dotados.*
 
 *Mas entre produzir esses fenômenos e conseguir um transporte existe uma distância enorme. No transporte, o trabalho do Espírito é mais complexo e mais difícil. E, principalmente, ele só pode agir por meio de um único médium: vários médiuns não podem colaborar ao mesmo tempo no mesmo transporte. Pior ainda: a presença de certas pessoas por quem o Espírito sente antipatia pode impedir completamente o trabalho dele. Além disso, os transportes sempre exigem uma concentração maior e, ao mesmo tempo, uma difusão maior de certos fluidos. Isso só é possível com os médiuns mais bem-dotados.*
 
@@ -266,7 +262,7 @@ A teoria dos transportes e das manifestações físicas em geral está muito bem
 
 *Fica claro, então, e vocês mesmos vão concordar: os fenômenos de tangibilidade, como pancadas, suspensão e movimentos, são simples. Eles acontecem pela concentração e pela dilatação de certos fluidos. Os médiuns que têm aptidão para isso conseguem provocá-los com a própria vontade e o próprio esforço, quando contam com a ajuda de Espíritos amigos e bem-intencionados. Já os transportes são muito mais complexos. Exigem um conjunto de circunstâncias especiais e só podem ser feitos por um único Espírito com um único médium. Além de tudo o que a tangibilidade exige, eles precisam de uma combinação muito especial para isolar e tornar invisível o que vai ser transportado.*
 
-*Vocês, espíritas, entendem minhas explicações e sabem bem o que é essa concentração de fluidos especiais que permite mover e tocar a matéria inerte. Vocês acreditam nisso como acreditam nos fenômenos da eletricidade e do magnetismo. Os fatos mediúnicos se parecem muito com esses fenômenos e, de certo modo, os confirmam e vão além deles. Quanto aos que não acreditam, e aos cientistas, que são ainda piores, não cabe a mim convencê-los, e não perco tempo com eles. Um dia vão se convencer pela força da evidência. Vão ter de se render diante dos fatos espíritas, como já tiveram de se render diante de outros fatos que no começo rejeitaram.*
+*Vocês, espíritas, entendem minhas explicações e sabem bem o que é essa concentração de fluidos especiais que permite mover e tocar a matéria inerte. Vocês acreditam nisso como acreditam nos fenômenos da eletricidade e do magnetismo. Os fatos mediúnicos se parecem muito com esses fenômenos e, de certo modo, os confirmam e vão além deles. Quanto aos que não acreditam, não cabe a mim convencê-los, e não perco tempo com eles. Um dia vão se convencer pela força da evidência. Vão ter de se render diante dos fatos espíritas, como já tiveram de se render diante de outros fatos que no começo rejeitaram.*
 
 *Resumindo: os fenômenos de tangibilidade são frequentes, mas os transportes são muito raros, porque as condições em que acontecem são muito difíceis de reunir. Por isso, nenhum médium pode dizer: “A tal hora, em tal momento, vou conseguir um transporte”. Muitas vezes, o próprio Espírito é impedido de fazer o seu trabalho. E esses fenômenos são duas vezes mais difíceis em público, porque quase sempre há ali resistências muito fortes, que paralisam os esforços do Espírito e, mais ainda, a ação do médium. Já num ambiente reservado, entre pessoas próximas, eles quase sempre acontecem de forma espontânea, muitas vezes sem que os médiuns saibam e sem nada planejado. Quando o médium está esperando por eles, ficam muito raros. Desconfiem, portanto, sempre que um médium se gabar de conseguir transportes quando quer. Seria o mesmo que dar ordens aos Espíritos como se fossem empregados dele, o que é simplesmente absurdo. E guardem esta regra geral: os fenômenos espíritas não acontecem para dar espetáculo nem para divertir curiosos. Se alguns Espíritos aceitam fazer isso, só pode ser com fenômenos simples, nunca com os que exigem condições excepcionais, como os transportes e outros parecidos.*
 
@@ -298,7 +294,7 @@ Nota de Erasto: *O Espírito que responde não sabe mais do que isso. Não perce
 
 **IV. As pessoas presentes têm alguma influência no fenômeno?**
 
-*— Quando elas não acreditam ou se opõem, podem nos atrapalhar muito. Preferimos dar nossas provas a quem acredita e a quem conhece bem o Espiritismo. Mas não quero dizer com isso que a má vontade consiga nos paralisar por completo.*
+*— Sim. Quem não acredita ou se opõe pode nos atrapalhar muito, ainda que não consiga nos impedir totalmente. Por isso preferimos dar nossas provas a quem acredita e a quem conhece bem o Espiritismo.*
 
 **V. Onde você foi buscar as flores e os doces que trouxe para cá?**
 
@@ -312,7 +308,7 @@ Nota de Erasto: *O Espírito que responde não sabe mais do que isso. Não perce
 
 *— Tirei de lugares que ninguém conhece, e fiz isso de um jeito que não vai causar prejuízo a ninguém.*
 
-Nota de Erasto: *Acho que o fato foi explicado pela metade, porque o Espírito que respondeu não tem capacidade para mais. Pode, sim, haver prejuízo real, mas ele não quis confessar que tinha desviado alguma coisa. Um objeto só pode ser substituído por outro idêntico, da mesma forma e do mesmo valor. Se um Espírito conseguisse pôr um objeto igual no lugar do que pegou, nem precisaria pegar o primeiro: bastaria trazer direto o que usaria na troca.*
+Nota de Erasto: *Acho que o fato foi explicado pela metade, porque o Espírito que respondeu não tem capacidade para mais. Pode, sim, haver prejuízo real, mas ele não quis confessar que tinha desviado alguma coisa. Para não causar prejuízo, ele teria de deixar no lugar um objeto idêntico, com a mesma forma e o mesmo valor. Mas, se um Espírito conseguisse arranjar esse objeto igual, nem precisaria pegar o primeiro: bastaria trazer direto o que usaria na troca.*
 
 **VIII. É possível trazer flores de outro planeta?**
 
@@ -344,7 +340,7 @@ Nota de Erasto: *Ele não quer admitir, mas é cansativo, sim, porque ele se vê
 
 *— Não. Eu o envolvo em mim mesmo.*
 
-Nota de Erasto: *A resposta não explica bem como isso funciona. Não é o próprio Espírito que envolve o objeto. O fluido dele pode se expandir, e ele combina uma parte desse fluido com o fluido animalizado do médium. É dentro dessa combinação que ele esconde e transporta o objeto escolhido.*
+Nota de Erasto: *A resposta não explica bem como isso funciona. O objeto não fica dentro do Espírito. O fluido do Espírito pode se expandir, e ele junta uma parte desse fluido com o fluido animalizado do médium, formando uma espécie de envoltório. É dentro desse envoltório que ele esconde o objeto e o transporta.*
 
 **XIV. Você traz com a mesma facilidade um objeto bem pesado, de 50 quilos, por exemplo?**
 
@@ -356,13 +352,13 @@ Nota de Erasto: *Está certo. Ele pode trazer objetos de 100 ou 200 quilos, porq
 
 *— Isso acontece muitas vezes, mais do que vocês imaginam. Mas dá para resolver: basta pedir ao Espírito que traga de volta o objeto que sumiu.*
 
-Nota de Erasto: *É verdade. Mas às vezes o que um Espírito leva não volta mais: os objetos que ele tira de uma casa e que o dono nunca mais encontra foram levados para muito longe. Só que levar um objeto embora exige quase as mesmas condições de fluido que trazê-lo. Por isso, só acontece com a ajuda de médiuns que tenham uma mediunidade especial. Então, quando alguma coisa sumir, é mais provável que seja descuido de vocês do que obra dos Espíritos.*
+Nota de Erasto: *É verdade. Mas às vezes o objeto não volta mais, porque foi levado para muito longe, e o dono nunca mais o encontra. Só que levar um objeto embora exige quase as mesmas condições de fluido que trazê-lo, e por isso só acontece com a ajuda de médiuns que tenham uma mediunidade especial. Então, quando alguma coisa sumir, é mais provável que seja descuido de vocês do que obra dos Espíritos.*
 
 **XVI. Alguns efeitos que consideramos fenômenos naturais podem ser causados por certos Espíritos?**
 
 *— Hoje em dia há muitos fatos assim. Vocês não os percebem porque não pensam neles, mas, com um pouco de reflexão, eles ficariam evidentes.*
 
-Nota de Erasto: *Não atribuam aos Espíritos o que é obra humana. Mas acreditem na influência deles. Ela é invisível e constante. Cria ao redor de vocês uma infinidade de circunstâncias e acontecimentos, necessários para que vocês façam o que precisam fazer e levem adiante a própria vida.*
+Nota de Erasto: *Não atribuam aos Espíritos o que é obra das pessoas. Mas acreditem na influência deles, que é invisível e constante: ela cria ao redor de vocês mil pequenas circunstâncias e acontecimentos de que vocês precisam para agir e levar a vida adiante.*
 
 **XVII. Alguns dos objetos que os Espíritos costumam trazer podem ter sido fabricados por eles mesmos? Ou seja, objetos que se formam espontaneamente a partir das mudanças que os Espíritos fazem no fluido universal, o elemento de que tudo é feito?**
 
@@ -376,12 +372,12 @@ Nota de Erasto: *Não atribuam aos Espíritos o que é obra humana. Mas acredite
 
 *— Tirei a matéria que os envolvia.*
 
-Nota de Erasto: *O que envolve os objetos não é exatamente matéria. É um fluido que vem metade do perispírito do médium e metade do Espírito que faz o transporte.*
+Nota de Erasto: *O que envolve os objetos não é exatamente matéria. É aquele envoltório de fluido de que falei na pergunta XIII: metade vem do perispírito do médium, e metade do Espírito que faz o transporte.*
 
-**XX. Um objeto pode ser trazido para um lugar completamente fechado? Em outras palavras: o Espírito pode espiritualizar um objeto material, de modo que ele consiga atravessar a matéria?**
+**XX. Um objeto pode ser trazido para um lugar completamente fechado? Em outras palavras: o Espírito consegue transformar um objeto material de modo que ele atravesse paredes?**
 
-*— Essa questão é complexa. O Espírito pode tornar invisíveis os objetos que transporta, mas não pode torná-los capazes de atravessar a matéria. Ele não pode desfazer a união das partes do objeto, porque isso seria destruí-lo. Depois de torná-lo invisível, o Espírito pode transportá-lo quando quiser e só soltá-lo no momento certo, para fazê-lo aparecer.*
+*— Essa questão é complexa. Um objeto que já existe, como uma flor colhida num jardim, o Espírito pode deixar invisível, mas não pode fazê-lo atravessar paredes. Para isso, teria de separar as partes de que o objeto é feito, e isso o destruiria. Por isso, um objeto assim não entra num lugar completamente fechado. O que o Espírito faz é deixá-lo invisível, levá-lo quando quiser e só soltá-lo na hora certa, quando ele aparece.*
 
-*Com os objetos que nós mesmos formamos, é diferente. Neles só usamos os elementos de que a matéria é feita, e esses elementos, por natureza, conseguem atravessar a matéria. Além disso, nós mesmos atravessamos as coisas mais sólidas tão facilmente quanto a luz do sol atravessa um vidro. Por isso, podemos dizer, sim, que levamos o objeto para dentro de um lugar completamente fechado. Mas só nesse caso.*
+*Com os objetos que nós mesmos formamos, é diferente. Eles são feitos só dos elementos básicos da matéria, e esses elementos atravessam qualquer coisa, assim como nós atravessamos as coisas mais sólidas tão facilmente quanto a luz do sol atravessa um vidro. Esses objetos, sim, podem ser levados para dentro de um lugar completamente fechado. Mas só eles.*
 
-Para entender como os objetos podem se formar espontaneamente, veja mais adiante o capítulo 8, sobre o laboratório do mundo invisível.
+Para entender como os Espíritos podem formar objetos, veja mais adiante o capítulo 8, sobre o laboratório do mundo invisível.

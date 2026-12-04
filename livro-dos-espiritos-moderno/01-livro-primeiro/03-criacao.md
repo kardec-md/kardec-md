@@ -88,7 +88,7 @@ O homem cuja tradição ficou conhecida pelo nome de Adão foi um dos sobreviven
 
 **— Essas diferenças constituem espécies distintas?**
 
-*— De forma alguma. Todos pertencem à mesma família. Acaso as diversas variedades de um mesmo fruto deixam de pertencer à mesma espécie?*
+*— De forma alguma. Todos pertencem à mesma família. Por acaso as diversas variedades de um mesmo fruto deixam de pertencer à mesma espécie?*
 
 ### 54 — Pelo fato de a humanidade não descender de um único indivíduo, os seres humanos deixam de ser irmãos?
 

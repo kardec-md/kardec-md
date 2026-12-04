@@ -18,7 +18,7 @@ Enquanto o corpo descansa, o Espírito se solta dos laços materiais. Fica mais 
 
 **III. Todos os Espíritos podem se tornar visíveis?**
 
-*— Todos podem, mas nem sempre têm permissão para isso, nem sempre querem.*
+*— Todos podem, mas nem sempre têm permissão para isso, e nem sempre querem.*
 
 **IV. Com que objetivo os Espíritos se tornam visíveis?**
 

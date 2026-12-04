@@ -20,7 +20,7 @@ Isso se chama sematologia, a linguagem dos sinais. Veja um exemplo marcante, que
 
 Um dia, um senhor que conhecemos recebeu uma carta nossa. Ele estava na sala de casa, onde várias pessoas faziam experimentos com as manifestações. Enquanto ele lia, a mesa usada nos experimentos veio de repente parar ao lado dele. Quando terminou de ler, ele foi deixar a carta em outra mesa, do outro lado da sala. A mesa dos experimentos o acompanhou e foi até onde estava a carta.
 
-Surpreso com a coincidência, ele imaginou que havia alguma relação entre a carta e aquele movimento. Perguntou ao Espírito o que estava acontecendo e soube que era o nosso Espírito familiar, ligado a nós por afinidade. Quando nos contaram o caso, perguntamos a esse Espírito por que tinha visitado aquele senhor. A resposta foi:
+Surpreso com a coincidência, ele imaginou que havia alguma relação entre a carta e aquele movimento. Perguntou ao Espírito o que estava acontecendo e soube que era um Espírito familiar, ligado a nós por afinidade. Quando nos contaram o caso, perguntamos a esse Espírito por que tinha visitado aquele senhor. A resposta foi:
 
 *— É natural que eu visite as pessoas com quem você se relaciona. Assim, se for preciso, posso dar os avisos necessários a você e a elas.*
 
